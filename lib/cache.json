@@ -1,6 +1,7 @@
 {
   "$id": "cache.json#",
   "$schema": "http://json-schema.org/draft-06/schema#",
+  "type": "object",
   "properties": {
     "beforeRequest": {
       "oneOf": [

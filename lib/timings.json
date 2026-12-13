@@ -1,6 +1,7 @@
 {
   "$id": "timings.json#",
   "$schema": "http://json-schema.org/draft-06/schema#",
+  "type": "object",
   "required": [
     "send",
     "wait",
@@ -8,32 +9,40 @@
   ],
   "properties": {
     "dns": {
-      "type": "number",
-      "min": -1
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "const": -1 }
+      ]
     },
     "connect": {
-      "type": "number",
-      "min": -1
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "const": -1 }
+      ]
     },
     "blocked": {
-      "type": "number",
-      "min": -1
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "const": -1 }
+      ]
     },
     "send": {
       "type": "number",
-      "min": -1
+      "minimum": 0
     },
     "wait": {
       "type": "number",
-      "min": -1
+      "minimum": 0
     },
     "receive": {
       "type": "number",
-      "min": -1
+      "minimum": 0
     },
     "ssl": {
-      "type": "number",
-      "min": -1
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "const": -1 }
+      ]
     },
     "comment": {
       "type": "string"
