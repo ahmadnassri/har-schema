@@ -22,7 +22,7 @@
     },
     "time": {
       "type": "number",
-      "min": 0
+      "minimum": 0
     },
     "request": {
       "$ref": "request.json#"

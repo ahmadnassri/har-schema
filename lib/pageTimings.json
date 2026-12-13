@@ -4,12 +4,16 @@
   "type": "object",
   "properties": {
     "onContentLoad": {
-      "type": "number",
-      "min": -1
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "const": -1 }
+      ]
     },
     "onLoad": {
-      "type": "number",
-      "min": -1
+      "anyOf": [
+        { "type": "number", "minimum": 0 },
+        { "const": -1 }
+      ]
     },
     "comment": {
       "type": "string"
